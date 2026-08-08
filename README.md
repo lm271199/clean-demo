@@ -93,7 +93,7 @@ python run_demo.py
 
 ---
 
-## 四、扩展建议（面试加分项）
+## 四、后续扩展可选
 
 1. **去重升级**：用 `datasketch` 的 MinHashLSH 替代自写 SimHash，支持亿级语料。
 2. **质量过滤升级**：用困惑度(perplexity)或轻量分类模型替代规则。
